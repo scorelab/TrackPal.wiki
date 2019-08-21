@@ -9,10 +9,10 @@ We are using reat-native-cli. So make sure to install react-native-cli rather th
 
 * Android Studio
 
-* * Android SDK
-* * Android SDK Platform
-* * (Optional) Android Virtual Device
-* * You can find a complete tutorial in the given below link.
+  * Android SDK
+  * Android SDK Platform
+  * (Optional) Android Virtual Device
+  * You can find a complete tutorial in the given below link.
 
 Install Reat-Native
 Configure Firebase
