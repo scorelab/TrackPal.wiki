@@ -25,15 +25,15 @@ Copy your credentials and paste the content in the following file.
 
 Example :
 
-`var firebaseConfig = {`
-  `apiKey: "your credentials",`
-  `authDomain: "your credentials",`
-  `databaseURL: "your credentials",`
-  `projectId: "your credentials",`
-  `storageBucket: "your credentials",`
-  `messagingSenderId: "your credentials",`
-  `appId: "your credentials"`
-`};`
+`var firebaseConfig = {
+  apiKey: "your credentials",
+  authDomain: "your credentials",
+  databaseURL: "your credentials",
+  projectId: "your credentials",
+  storageBucket: "your credentials",
+  messagingSenderId: "your credentials",
+  appId: "your credentials"`
+};`
 Note : Only config the firebase part.
 
 Rename the file name as `config.js` otherwise it won't work.
