@@ -1,18 +1,18 @@
 Install React-Native
 We are using reat-native-cli. So make sure to install react-native-cli rather than installing react-native-expo. Before installing react-native make sure to install the pre-requirements.
 
-Node
+* Node
 
-Python
+* Python
 
-JDK
+* JDK
 
-Android Studio
+* Android Studio
 
-Android SDK
-Android SDK Platform
-(Optional) Android Virtual Device
-You can find a complete tutorial in the given below link.
+* * Android SDK
+* * Android SDK Platform
+* * (Optional) Android Virtual Device
+* * You can find a complete tutorial in the given below link.
 
 Install Reat-Native
 Configure Firebase
